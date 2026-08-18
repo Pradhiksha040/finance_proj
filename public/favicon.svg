@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="favNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#0A2540" />
+      <stop offset="100%" stopColor="#051829" />
+    </linearGradient>
+    <linearGradient id="favGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#F5E8C4" />
+      <stop offset="50%" stopColor="#D4AF37" />
+      <stop offset="100%" stopColor="#AA820A" />
+    </linearGradient>
+  </defs>
+
+  <!-- C shape - elegant tapered serif style -->
+  <path 
+    d="M 66 22 C 40 18, 22 32, 22 48 C 22 64, 40 78, 66 74 C 62 67, 30 63, 30 48 C 30 33, 62 29, 66 22 Z" 
+    fill="url(#favNavyGrad)" 
+  />
+
+  <!-- P stem - elegant Roman column with top & bottom serifs -->
+  <path 
+    d="M 39 20 H 57 V 24 H 51 V 72 H 57 V 76 H 39 V 72 H 45 V 24 H 39 Z" 
+    fill="url(#favNavyGrad)" 
+  />
+
+  <!-- P loop - tapered custom path -->
+  <path 
+    d="M 51 24 C 66 24, 76 31, 76 38 C 76 45, 66 52, 51 52 V 46 C 62 46, 68 42, 68 38 C 68 34, 62 30, 51 30 Z" 
+    fill="url(#favNavyGrad)" 
+  />
+  
+  <!-- Bars of Chart -->
+  <rect x="31" y="52" width="2.5" height="12" rx="0.5" fill="url(#favGoldGrad)" />
+  <rect x="34.5" y="44" width="2.5" height="18" rx="0.5" fill="url(#favGoldGrad)" />
+  <rect x="38" y="36" width="2.5" height="24" rx="0.5" fill="url(#favGoldGrad)" />
+  <rect x="41.5" y="28" width="2.5" height="30" rx="0.5" fill="url(#favGoldGrad)" />
+  
+  <!-- Swooping Arrow - tapered curves and crisp arrowhead -->
+  <path 
+    d="M 24 74 Q 40 74, 56 54 T 75 22" 
+    stroke="url(#favGoldGrad)" 
+    stroke-width="3.5" 
+    fill="none" 
+    stroke-linecap="round" 
+  />
+  <polygon 
+    points="70,21 78,18 75,27" 
+    fill="url(#favGoldGrad)" 
+  />
+</svg>
